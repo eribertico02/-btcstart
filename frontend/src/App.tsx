@@ -22,7 +22,7 @@ const MatrixRain = () => {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
 
-    const characters = "01SOLARIS6789ABCDEFGHIJKLMNOPQRSTUVWXYZ$";
+    const characters = "01btcstart6789ABCDEFGHIJKLMNOPQRSTUVWXYZ$";
     const fontSize = 14;
     const columns = canvas.width / fontSize;
     const drops: number[] = [];

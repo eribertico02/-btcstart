@@ -24,7 +24,7 @@ Un nodo Bitcoin "pruned" (podado) mantiene la seguridad completa de la red pero 
 
 ## 2. Estrategia de Integración: "El Ancla de Verdad"
 
-Para su proyecto DeFi, la mejor manera de utilizar este nodo es como un **Servicio de Anclaje de Datos (Data Anchoring)**. Bitcoin actúa como el reloj y notario inmutable del mundo.
+Para su btcstart, la mejor manera de utilizar este nodo es como un **Servicio de Anclaje de Datos (Data Anchoring)**. Bitcoin actúa como el reloj y notario inmutable del mundo.
 
 ### Caso de Uso: Verificación de Integridad de Datos (Timestamping)
 

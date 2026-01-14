@@ -24,3 +24,8 @@ coverage/
 
 # OS
 Thumbs.db
+
+
+# Added by cargo
+
+/target
