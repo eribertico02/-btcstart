@@ -1,0 +1,10 @@
+# Configuración btcstart para Bitcoin Core (Testnet)
+testnet=1
+proxy=127.0.0.1:9050
+listen=1
+bind=127.0.0.1
+server=1
+rpcuser=btcstart
+rpcpassword=CAMBIAME_POR_PASSWORD_SEGURO
+txindex=1
+blockfilterindex=1
