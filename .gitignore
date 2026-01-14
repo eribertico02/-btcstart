@@ -1,0 +1,26 @@
+# General
+.DS_Store
+*.log
+node_modules/
+dist/
+build/
+coverage/
+
+# Secrets - CRITICAL
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!capacitor.config.json
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
