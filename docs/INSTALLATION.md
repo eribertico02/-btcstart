@@ -1,4 +1,4 @@
-# Guía de Instalación de btcstart (startbtc)
+# Guía de Instalación de btcstart
 
 Esta guía detalla los pasos necesarios para compilar y configurar el ecosistema btcstart desde el código fuente.
 
